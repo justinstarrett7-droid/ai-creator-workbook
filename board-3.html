@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Board 3: Build Your Escape — AI Creator Workbook</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+
+<a href="index.html" class="back-nav">← Back to Hub</a>
+
+<header class="header">
+    <span class="badge">Board 03 of 03</span>
+    <h1>Build Your Escape</h1>
+    <p class="tagline">The outcome board. Plug your numbers into the AdSense calculator, see exactly what it takes to replace your income, then follow the week-by-week plan to get there. The system you built in Boards 1 and 2 now becomes a real escape route.</p>
+</header>
+
+<nav class="nav">
+    <a href="#section-1"><span class="num">01</span> AdSense Calculator</a>
+    <a href="#section-2"><span class="num">02</span> 90-Day Action Plan</a>
+    <a href="#section-3"><span class="num">03</span> Pre-Workshop Readiness</a>
+    <a href="#section-4"><span class="num">04</span> The Full Story — Chris</a>
+</nav>
+
+<!-- ==================== SECTION 1: CALCULATOR ==================== -->
+<section id="section-1" class="section">
+    <span class="section-number">01</span>
+    <h2>AdSense Income Calculator</h2>
+    <p class="subtitle">Plug in your numbers. The calculator tells you exactly how many views you need per month — and per video — to replace your 9-to-5 on AdSense alone. This is just AdSense. Sponsorships, affiliates, and products are all upside on top.</p>
+
+    <div class="calculator">
+        <div class="calc-grid">
+            <div class="calc-inputs">
+                <label for="calc-salary">Monthly income you want to replace ($)</label>
+                <input type="number" id="calc-salary" value="5000" min="0">
+                <small>Your take-home from the 9-to-5 you want to quit.</small>
+
+                <label for="calc-cpm">Your niche's average CPM ($)</label>
+                <select id="calc-cpm">
+                    <option value="3">$3 — Gaming, entertainment, vlogs</option>
+                    <option value="5">$5 — Commentary, lifestyle, general</option>
+                    <option value="8" selected>$8 — Tech, education, tutorials</option>
+                    <option value="12">$12 — Business, marketing, personal dev</option>
+                    <option value="18">$18 — Finance, real estate, investing</option>
+                    <option value="25">$25 — Insurance, legal, B2B</option>
+                </select>
+                <small>CPM varies by niche. YouTube pays you roughly 55% of this as RPM.</small>
+
+                <label for="calc-videos">Videos you can publish per month</label>
+                <input type="number" id="calc-videos" value="8" min="1">
+                <small>Realistic number based on your time. 4 = one per week. 8 = two per week. 12 = three per week.</small>
+
+                <label for="calc-views">Current average views per video</label>
+                <input type="number" id="calc-views" value="500" min="0">
+                <small>Be honest. This is your channel average right now, not what you hope to hit.</small>
+            </div>
+
+            <div class="calc-outputs">
+                <div class="calc-output-item">
+                    <div class="label">Monthly views needed to replace income</div>
+                    <div class="value" id="out-views-total">—</div>
+                </div>
+                <div class="calc-output-item">
+                    <div class="label">Views per video needed (at your cadence)</div>
+                    <div class="value" id="out-views-video">—</div>
+                </div>
+                <div class="calc-output-item">
+                    <div class="label">What you're currently earning per month</div>
+                    <div class="value" id="out-current">—</div>
+                </div>
+                <div class="calc-output-item">
+                    <div class="label">Realistic timeline to the goal</div>
+                    <div class="value" id="out-timeline" style="font-size: 1rem;">—</div>
+                    <div class="sub">Based on typical channel growth curves with consistent execution of the system in this workbook.</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="calc-verdict">
+            <div class="headline" id="calc-verdict-headline">Fill in all fields to see your path.</div>
+            <p id="calc-verdict-text">Enter your current numbers above to see exactly where you are and what's required to replace your income.</p>
+        </div>
+    </div>
+
+    <h3>How to Read These Numbers Honestly</h3>
+    <p>The calculator gives you AdSense-only math. Most creators who quit their jobs through YouTube don't do it on AdSense alone — they stack income streams. Here's the realistic layered picture:</p>
+
+    <ul>
+        <li><strong>AdSense</strong> is the number above. It's the foundation, but it scales with views.</li>
+        <li><strong>Sponsorships</strong> typically add 30-100% on top of AdSense once you pass 10K subs and have decent engagement. A channel doing $3K/mo AdSense often does another $1-3K/mo in sponsorships.</li>
+        <li><strong>Affiliates</strong> can add anywhere from $100 to $10K/mo depending on niche. Tech, finance, and education niches have the best affiliate income.</li>
+        <li><strong>Products/coaching</strong> is where most creators 5-10x their revenue. Selling your own offer to your audience is the biggest income multiplier in creator economics.</li>
+    </ul>
+
+    <p>So the "views you need" number is a worst-case baseline. If you stack income streams, you can replace your salary with 30-50% fewer views than the calculator suggests.</p>
+
+    <div class="pro-tip">
+        <span class="emoji">📊</span>
+        <p><strong>Run this calculator 3 times.</strong> Once with your current channel numbers. Once with 3x your current average views (realistic 6-month goal). Once with 10x your current average (realistic 12-18 month goal). Watch how the timeline to freedom compresses. That's the compounding everyone underestimates.</p>
+    </div>
+
+    <div class="testimonial">
+        <div class="quote-mark">"</div>
+        <div class="quote">I was averaging 400 views per video in January. Ran the calculator, saw I needed 40K. Felt impossible. Six months later I was averaging 80K views. The curve is not linear — one breakout video changes everything.</div>
+        <div class="attribution">
+            <div class="avatar">M</div>
+            <div><strong>Mike</strong> <span class="result">$0 → $5K/mo in 2 months</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== SECTION 2: 90-DAY PLAN ==================== -->
+<section id="section-2" class="section">
+    <span class="section-number">02</span>
+    <h2>90-Day Quit-Your-Job Action Plan</h2>
+    <p class="subtitle">Week-by-week checklist combining the AI workflows from Boards 1 and 2 with the topic method into a concrete escape plan. This is what you do from Week 1 to Week 12.</p>
+
+    <h3>Phase 1: Foundation (Weeks 1-2)</h3>
+    <p>You're not making content yet. You're building the engine. Skipping these weeks is why 90% of creators fail.</p>
+
+    <div class="week-grid">
+        <div class="week-card">
+            <div class="week-num">WEEK 01</div>
+            <h4>Audience + Tool Setup</h4>
+            <ul>
+                <li>Complete Board 1 Worksheet 1 (Audience Decoder)</li>
+                <li>Set up Claude account + Project</li>
+                <li>Set up 1of10 account</li>
+                <li>Pick your target channel to reverse-engineer</li>
+                <li>Run the Topic Generator prompt (Board 1)</li>
+            </ul>
+        </div>
+        <div class="week-card">
+            <div class="week-num">WEEK 02</div>
+            <h4>Research + Scanner Launch</h4>
+            <ul>
+                <li>Run the Title Pattern Extractor (Board 1)</li>
+                <li>Run the Thumbnail DNA Analyzer (Board 1)</li>
+                <li>Run the Gap Finder (Board 1)</li>
+                <li>Build + launch your Daily Scanner</li>
+                <li>Choose your first 10 topics from the scanner + gap finder output</li>
+            </ul>
+        </div>
+    </div>
+
+    <h3>Phase 2: First Content Wave (Weeks 3-6)</h3>
+    <p>Now you publish. Cadence matters more than quality at this stage — you're training the algorithm AND finding your first pocket.</p>
+
+    <div class="week-grid">
+        <div class="week-card">
+            <div class="week-num">WEEK 03</div>
+            <h4>First 2 Videos</h4>
+            <ul>
+                <li>Record + upload 2 videos from your topic list</li>
+                <li>Use the Script Outline prompt for each</li>
+                <li>Use the SEO Package Builder for each</li>
+                <li>Use the Thumbnail Pipeline for each</li>
+                <li>Run morning scanner every weekday</li>
+            </ul>
+        </div>
+        <div class="week-card">
+            <div class="week-num">WEEK 04</div>
+            <h4>First 2 More Videos</h4>
+            <ul>
+                <li>Another 2 videos from your list</li>
+                <li>Review Week 3 CTR — above/below 4%?</li>
+                <li>If CTR low, rework thumbnails using swipe file</li>
+                <li>Keep running scanner daily</li>
+            </ul>
+        </div>
+        <div class="week-card">
+            <div class="week-num">WEEK 05</div>
+            <h4>Look for Pockets</h4>
+            <ul>
+                <li>Another 2 videos</li>
+                <li>Check: is any topic outperforming your average by 2-3x?</li>
+                <li>If yes, you may have found your first pocket</li>
+                <li>Run Weekly Analytics Review prompt</li>
+            </ul>
+        </div>
+        <div class="week-card">
+            <div class="week-num">WEEK 06</div>
+            <h4>Double Down or Pivot</h4>
+            <ul>
+                <li>If pocket found: make 3-5 videos in it over 10 days</li>
+                <li>If no pocket yet: publish 2 more from your list</li>
+                <li>Review what's working vs. not using analytics prompt</li>
+                <li>Adjust topic list based on data</li>
+            </ul>
+        </div>
+    </div>
+
+    <h3>Phase 3: Scale + First Revenue (Weeks 7-10)</h3>
+    <p>This is where monetization should kick in for most channels. Not the end-game, but the proof it's working.</p>
+
+    <div class="week-grid">
+        <div class="week-card">
+            <div class="week-num">WEEK 07</div>
+            <h4>Monetization Check</h4>
+            <ul>
+                <li>Continue pocket content or new topics from scanner</li>
+                <li>Check YPP eligibility (1K subs + 4K watch hours)</li>
+                <li>If close, double cadence to get over the line</li>
+            </ul>
+        </div>
+        <div class="week-card">
+            <div class="week-num">WEEK 08</div>
+            <h4>First Breakout</h4>
+            <ul>
+                <li>By now, one video should be outperforming significantly</li>
+                <li>Analyze why — what made it different?</li>
+                <li>Extract the formula, apply to next 3 videos</li>
+            </ul>
+        </div>
+        <div class="week-card">
+            <div class="week-num">WEEK 09</div>
+            <h4>Second Pocket Hunt</h4>
+            <ul>
+                <li>Scanner + gap finder again for fresh opportunities</li>
+                <li>Start thinking about sponsorship outreach</li>
+                <li>Build email list starting from descriptions</li>
+            </ul>
+        </div>
+        <div class="week-card">
+            <div class="week-num">WEEK 10</div>
+            <h4>Cadence Lock</h4>
+            <ul>
+                <li>By now you should be batching content</li>
+                <li>Run Weekly Analytics + commit to a new cadence</li>
+                <li>Most creators hit first meaningful monetization this week</li>
+            </ul>
+        </div>
+    </div>
+
+    <h3>Phase 4: The Escape Conversation (Weeks 11-12)</h3>
+    <p>If you executed Weeks 1-10 with discipline, this is where you start making the real calculation. Some creators are at $1-3K/mo here. Some are at $5-10K/mo. Some are at $16K like Chris.</p>
+
+    <div class="week-grid">
+        <div class="week-card">
+            <div class="week-num">WEEK 11</div>
+            <h4>Real Numbers Check</h4>
+            <ul>
+                <li>Re-run the AdSense calculator with your current numbers</li>
+                <li>Add estimated sponsorship + affiliate + product income</li>
+                <li>Compare to your salary replacement target</li>
+                <li>How close are you? What's the gap?</li>
+            </ul>
+        </div>
+        <div class="week-card">
+            <div class="week-num">WEEK 12</div>
+            <h4>Decision Point</h4>
+            <ul>
+                <li>If within 50% of target: 3-6 more months to quit</li>
+                <li>If within 80%: next 60 days decides it</li>
+                <li>If at or above target: START THE EXIT CONVERSATION</li>
+                <li>Run the full 90 days again from scratch for the next pocket wave</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="pro-tip">
+        <span class="emoji">🎯</span>
+        <p><strong>The discipline test:</strong> The hardest part of this 90 days isn't execution — it's not quitting when Weeks 4-6 feel flat. Every single student who made it to $5K+ went through a "this isn't working" moment between week 3 and week 6. The ones who pushed through hit their first pocket by week 8. The ones who quit never found out what was 2 weeks away.</p>
+    </div>
+
+    <div class="testimonial">
+        <div class="quote-mark">"</div>
+        <div class="quote">Week 5 I almost quit. Had uploaded 10 videos, views were stuck at 300. Trusted the plan, kept the scanner running, hit a pocket in week 7. Month 3 I was doing $16K. Quit the job. It was two weeks of doubt between failure and success.</div>
+        <div class="attribution">
+            <div class="avatar">C</div>
+            <div><strong>Chris</strong> <span class="result">$0 → $16K/mo in 3 months</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== SECTION 3: PRE-WORKSHOP READINESS ==================== -->
+<section id="section-3" class="section">
+    <span class="section-number">03</span>
+    <h2>Pre-Workshop Readiness Checklist</h2>
+    <p class="subtitle">You have your workshop seat already. This is how you make sure you get maximum value out of it. Do this in the 72 hours before April 30.</p>
+
+    <h3>72 Hours Before</h3>
+    <div class="checklist">
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Block your calendar for April 30, 6-9pm Central.</strong><span>90 minutes scheduled, but the workshop often runs longer. Don't schedule anything after.</span></div></div>
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Complete Board 1 — all 4 sections.</strong><span>If you haven't finished Board 1, the workshop will feel abstract. The scanner setup especially matters.</span></div></div>
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Have your channel data pulled.</strong><span>YouTube Studio → last 28 days analytics. CTR, average view duration, top 5 videos. Have it in a tab.</span></div></div>
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Join the workshop room 10 minutes early.</strong><span>Test audio/video. Grab a seat near the front of the Zoom grid.</span></div></div>
+    </div>
+
+    <h3>Day Of</h3>
+    <div class="checklist">
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Have your top 3 questions written down.</strong><span>What's the one thing about the Pocket Method you most want answered? Ask it early, before Q&A gets crowded.</span></div></div>
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Have your channel URL ready.</strong><span>Live channel audits happen. If you're brave enough to volunteer, having your URL ready means you can raise your hand first.</span></div></div>
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Come with a pen and paper — not just a laptop.</strong><span>The highest-retention students take handwritten notes during the workshop. Recall goes up massively vs. typing.</span></div></div>
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Be willing to be uncomfortable.</strong><span>Some of what gets covered will challenge what you think you know about YouTube. Come curious, not defensive.</span></div></div>
+    </div>
+
+    <div class="webinar-soft">
+        <span class="eyebrow">Reminder</span>
+        <h3>Your Workshop Seat</h3>
+        <p>You're already registered. Nothing else to do — just show up ready. This workbook is designed to make sure you do.</p>
+        <div class="date">📅 April 30 • 6:00 PM Central • 90+ minutes</div>
+    </div>
+</section>
+
+<!-- ==================== SECTION 4: CHRIS FULL STORY ==================== -->
+<section id="section-4" class="section">
+    <span class="section-number">04</span>
+    <h2>The Full Story: Chris, $0 → $16K/mo in 3 Months</h2>
+    <p class="subtitle">You've seen his quote throughout this workbook. Here's the full version — the context, the doubts, the turning point. If this workbook feels like a lot, his story might be the proof you need that it's worth doing.</p>
+
+    <h3>The Backstory</h3>
+    <p>Chris was brand new to YouTube. Political commentary niche. He'd tried every online business model in the book before — drop shipping, e-com, affiliate marketing, all of it. Nothing had worked.</p>
+
+    <p>His own words, roughly: <em>"This was my last shot. If YouTube didn't work either, I was done with online business entirely. I was going to accept that it wasn't for me."</em></p>
+
+    <h3>What Changed</h3>
+    <p>The interesting thing about Chris is that when we started working together, he wasn't doing anything particularly wrong. He wasn't being lazy. He wasn't ignoring fundamentals. He just didn't have a system he believed in.</p>
+
+    <p>That's the part most creator advice misses. The tactics are available everywhere. What's rare is having <strong>certainty about what you're doing</strong> — the conviction to keep posting when views are low, the discipline to double down on a pocket when it works, the judgment to kill a pocket when it's dying.</p>
+
+    <p>Chris didn't need to learn <em>more</em>. He needed to commit to <em>one thing</em> and run it with conviction. The system he committed to is the same system outlined in this workbook — topic scanner, Pocket Method, execute the tools in Board 2, follow the 90-day plan.</p>
+
+    <h3>The Numbers</h3>
+    <div class="stats-row">
+        <div class="stat-card">
+            <div class="stat-num">$0</div>
+            <div class="stat-label">Month 1 — Starting out</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-num">~$1K</div>
+            <div class="stat-label">Month 2 — First monetization</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-num">$16K</div>
+            <div class="stat-label">Month 3 — Pocket hit hard</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-num">Full-time</div>
+            <div class="stat-label">Today — Quit his job</div>
+        </div>
+    </div>
+
+    <h3>What He's Doing Now</h3>
+    <p>Chris is a full-time YouTuber. He doesn't work for anyone else. His day is: run the scanner in the morning, film and edit 2-3 times a week, check analytics on Sunday, publish. That's his job now. He builds his own schedule, reports to nobody, and is scaling past his first year.</p>
+
+    <p>Every creator's numbers will look different. Some will hit $3K in their third week like Dylan. Some will hit full-time in 3.5 months like Aaron. Some will take 6 months to hit their first $1K and then $16K a month later like Chris. The shape of the curve is not smooth — it's a flat line that suddenly becomes a cliff up. The only variable is whether you're still executing when the cliff shows up.</p>
+
+    <div class="pro-tip">
+        <span class="emoji">🔥</span>
+        <p><strong>The thing Chris said that stuck with me:</strong> "I wasn't doing anything wrong before. I was just doing too many things at once. The moment I committed to one system, everything changed." — That's the gift of this workbook. One system. Run it.</p>
+    </div>
+
+    <div class="webinar-soft">
+        <span class="eyebrow">The next step</span>
+        <h3>See you on April 30.</h3>
+        <p>Workshop is live. You have your workbook. Show up ready to execute — the next 90 days can look like Chris's if you commit to the system.</p>
+        <div class="date">📅 April 30 • 6:00 PM Central</div>
+    </div>
+</section>
+
+<!-- ==================== FINAL ==================== -->
+<section class="section" style="text-align: center;">
+    <h2>You've made it through the workbook.</h2>
+    <p class="subtitle">Three boards, six deliverables, one system. Now the work begins. See you on April 30.</p>
+    <p style="margin-top: 28px;">
+        <a href="index.html" style="display: inline-block; background: var(--bg-card); color: var(--text-primary); padding: 14px 30px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 0.95rem; border: 1px solid var(--border);">← Back to Hub</a>
+    </p>
+</section>
+
+<footer class="footer">
+    <p class="brand">AI Creator Workbook</p>
+    <p>Board 03 of 03 — Build Your Escape</p>
+    <p style="margin-top: 16px; font-size: 0.8rem;">This workbook is for personal use by the buyer. Sharing is not permitted.</p>
+</footer>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

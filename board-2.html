@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Board 2: Execute the System — AI Creator Workbook</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+
+<a href="index.html" class="back-nav">← Back to Hub</a>
+
+<header class="header">
+    <span class="badge">Board 02 of 03</span>
+    <h1>Execute the System</h1>
+    <p class="tagline">Your AI toolkit. Every tool covered in the workshop — set up, configured, and ready to run. By the end of this board, you'll have your Claude workflows saved, your thumbnail pipeline built with 1of10, and a swipe file of proven thumbnail formulas you can model immediately.</p>
+</header>
+
+<nav class="nav">
+    <a href="#section-1"><span class="num">01</span> AI Tool Setup Guide</a>
+    <a href="#section-2"><span class="num">02</span> The Claude Workflows</a>
+    <a href="#section-3"><span class="num">03</span> 1of10 Thumbnail Pipeline</a>
+    <a href="#section-4"><span class="num">04</span> Thumbnail Formula Swipe File</a>
+</nav>
+
+<!-- ==================== SECTION 1: AI TOOL SETUP ==================== -->
+<section id="section-1" class="section">
+    <span class="section-number">01</span>
+    <h2>AI Tool Setup Guide</h2>
+    <p class="subtitle">The workshop covers two AI tools — Claude for everything text-based, and 1of10 for thumbnail generation. This section gets both accounts set up in under 10 minutes.</p>
+
+    <div class="features">
+        <div class="feature-card">
+            <span class="emoji">🧠</span>
+            <h3>Claude (Primary)</h3>
+            <p>Used for: topic research, scripting, title generation, thumbnail prompts, analytics review, content repurposing. This is your main AI workhorse.</p>
+            <div class="tags"><span class="tag">Free tier works</span><span class="tag">Pro recommended</span></div>
+        </div>
+        <div class="feature-card">
+            <span class="emoji">🎨</span>
+            <h3>1of10 (Thumbnails)</h3>
+            <p>Used for: AI thumbnail generation built specifically for YouTube creators. Way better than generic image tools for YouTube thumbnails.</p>
+            <div class="tags"><span class="tag">YouTube-specific</span></div>
+        </div>
+        <div class="feature-card">
+            <span class="emoji">🔁</span>
+            <h3>The Pipeline</h3>
+            <p>Claude writes the prompt → you paste into 1of10 → 1of10 generates the thumbnail → you pick the winner. Simple, repeatable, works for any niche.</p>
+            <div class="tags"><span class="tag">Repeatable</span></div>
+        </div>
+    </div>
+
+    <h3>Setup Step 1 — Claude</h3>
+
+    <div class="checklist">
+        <div class="checklist-item">
+            <div class="check"></div>
+            <div class="content">
+                <strong>Go to claude.ai and create a free account.</strong>
+                <span>The free tier works for getting started, but Claude Pro ($20/mo) is recommended once you're running the scanner daily — the usage limits matter.</span>
+            </div>
+        </div>
+        <div class="checklist-item">
+            <div class="check"></div>
+            <div class="content">
+                <strong>Enable web search in settings.</strong>
+                <span>Critical. Without web search, Claude can't do the research-heavy prompts in Board 1. Settings → Features → Web Search → ON.</span>
+            </div>
+        </div>
+        <div class="checklist-item">
+            <div class="check"></div>
+            <div class="content">
+                <strong>Create a Project for your channel.</strong>
+                <span>Projects let you save context (your niche, audience, brand voice) so you don't re-paste it every time. Click "New Project" and name it your channel name.</span>
+            </div>
+        </div>
+        <div class="checklist-item">
+            <div class="check"></div>
+            <div class="content">
+                <strong>Add your channel context to the project.</strong>
+                <span>In Project Instructions, paste: your niche, your audience profile (from Board 1 Worksheet 1), your brand voice, your top 3 competitor channels. Now every chat in the project has this loaded.</span>
+            </div>
+        </div>
+        <div class="checklist-item">
+            <div class="check"></div>
+            <div class="content">
+                <strong>Save your scanner prompt as a starred conversation.</strong>
+                <span>Run the Daily Scanner prompt from Board 1 once inside your project. Star the conversation. Tomorrow morning, just open it and type "run today's scan" — Claude remembers everything.</span>
+            </div>
+        </div>
+    </div>
+
+    <h3>Setup Step 2 — 1of10</h3>
+
+    <div class="checklist">
+        <div class="checklist-item">
+            <div class="check"></div>
+            <div class="content">
+                <strong>Sign up at 1of10.com.</strong>
+                <span>Purpose-built for YouTube thumbnails — it's trained on what actually works on YouTube, not generic image generation. Way better than ChatGPT or Midjourney for this specific use case.</span>
+            </div>
+        </div>
+        <div class="checklist-item">
+            <div class="check"></div>
+            <div class="content">
+                <strong>Upload a reference photo of yourself.</strong>
+                <span>If you do face-cam content, this is critical — you can generate thumbnails that look like you. Upload 3-5 clear photos from different angles for best results.</span>
+            </div>
+        </div>
+        <div class="checklist-item">
+            <div class="check"></div>
+            <div class="content">
+                <strong>Bookmark both tools side-by-side.</strong>
+                <span>Pin Claude and 1of10 tabs next to each other. The pipeline is: generate thumbnail idea in Claude → copy the prompt → paste into 1of10 → done. Tabs next to each other = 30-second workflow.</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="pro-tip">
+        <span class="emoji">💡</span>
+        <p><strong>Pro Tip:</strong> Don't skip the Projects setup in Claude. Creators who ignore it end up re-pasting their niche context every single time — that's 30 seconds per session that turns into hours per month. Setting up the project once saves you the equivalent of a full workday every quarter.</p>
+    </div>
+</section>
+
+<!-- ==================== SECTION 2: CLAUDE WORKFLOWS ==================== -->
+<section id="section-2" class="section">
+    <span class="section-number">02</span>
+    <h2>The Claude Workflows</h2>
+    <p class="subtitle">Three workflows that cover 90% of what you'll need Claude to do on a weekly basis. Save these prompts, run them as needed. Each one replaces hours of manual work.</p>
+
+    <h3>Workflow 1: Script Outline Generator</h3>
+    <p>You've picked a topic (from Board 1). Now you need a script outline. Paste this and get a retention-optimized script structure in 90 seconds.</p>
+
+    <div class="prompt-box">
+        <div class="prompt-header">
+            <div class="prompt-label"><span class="icon">📋 PROMPT</span> Script Outline Generator</div>
+            <div class="prompt-toggle">Expand ▼</div>
+        </div>
+        <div class="prompt-content">
+            <div class="prompt-inner">
+                <button class="copy-btn">📋 Copy Prompt</button>
+                <pre>You are an expert YouTube scriptwriter. I need a script outline that's optimized for maximum retention and designed to outperform existing videos on my topic. Do all research yourself.
+
+STEP 1 — COMPETITIVE RESEARCH (do this yourself):
+Search YouTube for the top 10 videos on this topic. Identify:
+- What angles they cover
+- What they MISS
+- What their comment sections ask for but don't get
+- Average video length and pacing
+
+STEP 2 — WRITE MY SCRIPT OUTLINE:
+
+A) THE HOOK (first 5-10 seconds)
+- The exact opening line — immediate curiosity or pattern interrupt
+- Preview the payoff without giving it away
+
+B) THE SETUP (next 20-30 seconds)
+- Establish the stakes
+- Quick credibility marker
+- Tease the structure
+
+C) MAIN CONTENT (structured for retention)
+- 3-5 clear sections with open loops between them
+- Key point, example, and visual direction for each
+- Retention hook every 2-3 minutes
+
+D) THE PAYOFF
+- Deliver on the hook
+- "But wait" bonus value moment
+
+E) CTA SEQUENCE
+- Mid-video subscribe nudge
+- End-screen recommendation
+- Description box CTA
+
+STEP 3 — DIFFERENTIATION:
+Tell me exactly what will make THIS video better than the top 10 existing ones. What angle am I taking that nobody else has?
+
+MY VIDEO TOPIC: [Topic]
+TARGET LENGTH: [Minutes]
+MY TONE: [Casual / aggressive / educational / comedic / etc.]
+MY NICHE: [from project context]
+
+Research everything yourself. Output the outline.</pre>
+            </div>
+        </div>
+    </div>
+
+    <h3>Workflow 2: SEO Package Builder</h3>
+    <p>Before you upload, run this. Claude gives you optimized titles, description, tags, hashtags — all researched against current search trends.</p>
+
+    <div class="prompt-box">
+        <div class="prompt-header">
+            <div class="prompt-label"><span class="icon">📋 PROMPT</span> SEO Package Builder</div>
+            <div class="prompt-toggle">Expand ▼</div>
+        </div>
+        <div class="prompt-content">
+            <div class="prompt-inner">
+                <button class="copy-btn">📋 Copy Prompt</button>
+                <pre>You are a YouTube SEO strategist. I'm about to upload a video. Build me a complete SEO package optimized for search AND suggested traffic. Research current trends yourself.
+
+STEP 1 — RESEARCH:
+Search YouTube and Google for the topic I describe below. Find:
+- What exact keywords people are searching for
+- What's currently ranking in the top 3 for each keyword
+- Search volume trends (rising, falling, stable)
+
+STEP 2 — DELIVER THE PACKAGE:
+
+A) 3 TITLE OPTIONS
+- Ranked by predicted CTR
+- Each uses a different emotional trigger (curiosity / urgency / controversy / etc.)
+- Character count under 60
+
+B) FULL VIDEO DESCRIPTION
+- First 3 sentences: hook + primary keyword naturally placed
+- Middle: expanded description with timestamps placeholder
+- End: CTA + social links placeholder
+- 200-300 words total
+
+C) 20 TAGS
+- Ordered by relevance and priority
+- Mix of broad (topic), medium (topic+modifier), and long-tail (question-based)
+
+D) 5 HASHTAGS
+- Research which hashtags are currently active in this niche
+
+E) SUGGESTED END-SCREEN VIDEOS
+- 3 topic ideas that would create a binge loop from this video
+
+VIDEO TOPIC: [Topic]
+VIDEO TITLE (if decided): [Or "help me decide"]
+CORE KEYWORD TARGET: [If known]
+MY NICHE: [from project]
+
+Research current data. Deliver a complete package I can copy-paste into YouTube Studio.</pre>
+            </div>
+        </div>
+    </div>
+
+    <h3>Workflow 3: Weekly Analytics Review</h3>
+    <p>Every Sunday, run this with your week's numbers. Claude tells you what's working, what's not, and gives you 3 specific action items for the next week.</p>
+
+    <div class="prompt-box">
+        <div class="prompt-header">
+            <div class="prompt-label"><span class="icon">📋 PROMPT</span> Weekly Analytics Review</div>
+            <div class="prompt-toggle">Expand ▼</div>
+        </div>
+        <div class="prompt-content">
+            <div class="prompt-inner">
+                <button class="copy-btn">📋 Copy Prompt</button>
+                <pre>You are my YouTube analytics advisor. I'm going to give you my numbers for this week. You research current benchmarks for my niche, then give me specific actions.
+
+STEP 1 — BENCHMARK RESEARCH (do this yourself):
+Search for current YouTube benchmarks in my niche:
+- What's a good CTR for channels my size?
+- What's typical average view duration?
+- What growth rate should I target?
+
+STEP 2 — ANALYZE MY DATA:
+My channel this week:
+- Views: [X]
+- Watch time: [X hours]
+- Subscribers gained: [X]
+- Impressions: [X]
+- CTR: [X%]
+- Average view duration: [X:XX]
+
+My videos this week:
+1. [Title] — CTR: [X%], Avg duration: [X:XX], Views: [X]
+2. [Title] — CTR: [X%], Avg duration: [X:XX], Views: [X]
+(list all videos from this week)
+
+STEP 3 — GIVE ME:
+1. How I compare to niche benchmarks (be direct)
+2. The #1 thing working — and how to double down
+3. The #1 thing holding me back — and how to fix it
+4. 3 specific action items for next week, ranked by impact
+5. Which video should I make more like?
+6. Which video style should I stop making?
+7. One wildcard experiment to try in the next 2 weeks
+
+My niche: [from project]
+My current subscriber count: [X]
+My channel age: [X months]
+
+Be direct. Specific actions, not generic advice.</pre>
+            </div>
+        </div>
+    </div>
+
+    <div class="testimonial">
+        <div class="quote-mark">"</div>
+        <div class="quote">The weekly analytics prompt is my Sunday ritual now. 10 minutes, I know exactly what to fix. It's like having a $5K/month consultant on retainer for the price of Claude Pro.</div>
+        <div class="attribution">
+            <div class="avatar">L</div>
+            <div><strong>Lou Valentino</strong> <span class="result">$40K/mo — AdSense only</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== SECTION 3: 1OF10 PIPELINE ==================== -->
+<section id="section-3" class="section">
+    <span class="section-number">03</span>
+    <h2>The 1of10 Thumbnail Pipeline</h2>
+    <p class="subtitle">How to generate high-CTR thumbnails in under 5 minutes using Claude + 1of10. The key insight: you don't prompt 1of10 directly. You have Claude write the prompt for you based on your niche research.</p>
+
+    <div class="steps-row">
+        <div class="step-card">
+            <div class="step-num">1</div>
+            <h4>Ask Claude to Write the Prompt</h4>
+            <span class="automated-tag">2 min</span>
+            <p>Use the prompt below. Claude writes a detailed image prompt based on your video topic and niche style guide.</p>
+        </div>
+        <div class="step-card">
+            <div class="step-num">2</div>
+            <h4>Paste Into 1of10</h4>
+            <span class="automated-tag">30 sec</span>
+            <p>Copy Claude's prompt, paste into 1of10's generator, hit go.</p>
+        </div>
+        <div class="step-card">
+            <div class="step-num">3</div>
+            <h4>Generate 4-6 Variations</h4>
+            <span class="automated-tag">1 min</span>
+            <p>Never settle for the first one. Run it 4-6 times. Pick the strongest.</p>
+        </div>
+        <div class="step-card">
+            <div class="step-num">4</div>
+            <h4>Mobile Test</h4>
+            <span class="automated-tag">30 sec</span>
+            <p>Shrink it to thumbnail size. Can you read the text at 2 inches wide? If not, redo.</p>
+        </div>
+    </div>
+
+    <h3>The Thumbnail Prompt Writer</h3>
+    <p>Paste this into Claude. It outputs a fully-formed image prompt that you drop into 1of10.</p>
+
+    <div class="prompt-box">
+        <div class="prompt-header">
+            <div class="prompt-label"><span class="icon">📋 PROMPT</span> 1of10 Thumbnail Prompt Writer</div>
+            <div class="prompt-toggle">Expand ▼</div>
+        </div>
+        <div class="prompt-content">
+            <div class="prompt-inner">
+                <button class="copy-btn">📋 Copy Prompt</button>
+                <pre>You are an expert YouTube thumbnail designer. I need you to write a detailed image generation prompt I can paste into 1of10 (an AI thumbnail tool). Do niche research first so the thumbnail matches what's working in my space.
+
+STEP 1 — RESEARCH (do this yourself):
+Search YouTube for the top 5-10 videos on a topic similar to mine. Note:
+- Dominant colors in their thumbnails
+- Text treatment (size, color, positioning)
+- Whether they show faces, what expressions, positioning
+- Background style (solid, gradient, textured, photo)
+- Any visual objects or props that appear repeatedly
+
+STEP 2 — WRITE THE 1of10 PROMPT:
+Based on your research, write a detailed image prompt that specifies:
+- The main subject (face + expression, or object + treatment)
+- Background style and colors
+- Text overlay (exact words, font style, color, position)
+- Emotional mood
+- Composition (rule of thirds, focal point)
+- Any specific visual elements that make winners in this niche win
+
+The prompt should be detailed enough that 1of10 generates a thumbnail that matches what's working in my niche, not a generic AI-looking image.
+
+STEP 3 — WRITE 3 VARIATIONS:
+Give me 3 different prompts for the same video — each with a different emotional angle:
+- Variation A: Shock/surprise
+- Variation B: Curiosity gap
+- Variation C: Bold statement / confrontational
+
+MY VIDEO TOPIC: [Topic]
+MY VIDEO TITLE: [Title]
+DO I WANT MY FACE IN IT: [Yes / No]
+MY BRAND COLORS: [From Board 1 research, or "suggest some"]
+KEY TEXT I WANT ON THUMBNAIL (optional): [Short phrase, 2-4 words max]
+MY NICHE: [from project]
+
+Research niche-specific thumbnail patterns first. Then output 3 detailed prompts ready to paste into 1of10.</pre>
+            </div>
+        </div>
+    </div>
+
+    <div class="pro-tip">
+        <span class="emoji">🎨</span>
+        <p><strong>Why this works better than prompting 1of10 directly:</strong> 1of10 is trained on thumbnails but doesn't know your specific niche's visual patterns. Claude researches your niche, identifies what works, then writes a prompt tuned to your space. You're stacking two AIs — one for strategy, one for execution. That's the Amplifier approach.</p>
+    </div>
+
+    <h3>Thumbnail Decision Checklist</h3>
+    <p>Before you commit a thumbnail, run through this list. If you can't check all 10, regenerate.</p>
+
+    <div class="checklist">
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Is the focal point clear within 0.5 seconds?</strong><span>Squint at it. If you can't tell what it's about, neither can a scrolling viewer.</span></div></div>
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Does it read at 2-inch width?</strong><span>Shrink it to mobile size. Text must still be readable. Composition must still make sense.</span></div></div>
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Is the text 4 words or fewer?</strong><span>More than 4 and viewers won't read it. Exception: if the text IS the hook (like a controversial quote).</span></div></div>
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Does the color palette contrast with YouTube's feed?</strong><span>YouTube is dark mode. If your thumbnail is all dark, it disappears. Bright accent colors pop.</span></div></div>
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>If there's a face, is there emotion?</strong><span>Neutral faces kill CTR. Shocked, angry, confused, mischievous — pick one and commit.</span></div></div>
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Does it create a curiosity gap with the title?</strong><span>Title + thumbnail should complement, not repeat. If the title says "I quit my job," the thumbnail shouldn't say "I QUIT" — it should show the *feeling*.</span></div></div>
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Is it different from your last 5 thumbnails?</strong><span>Visual pattern-break matters. If your last 5 are all the same, viewers stop clicking.</span></div></div>
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Would a stranger understand the hook without context?</strong><span>Half your audience on a successful video is non-subscribers. The thumbnail must work cold.</span></div></div>
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Does it look like it belongs on YouTube?</strong><span>AI-looking or stock-looking thumbnails tank CTR. The 1of10 prompt writer (above) helps avoid this.</span></div></div>
+        <div class="checklist-item"><div class="check"></div><div class="content"><strong>Am I proud to put this on my channel page?</strong><span>It needs to fit with your other thumbnails when someone scrolls your channel. Consistency matters.</span></div></div>
+    </div>
+</section>
+
+<!-- ==================== SECTION 4: THUMBNAIL SWIPE FILE ==================== -->
+<section id="section-4" class="section">
+    <span class="section-number">04</span>
+    <h2>Thumbnail Formula Swipe File</h2>
+    <p class="subtitle">Proven thumbnail templates you can model directly. Each one includes the formula that makes it work — so you can adapt the structure to any topic in any niche. These aren't theoretical — they're thumbnails that produced real results.</p>
+
+    <p><em>Instructions: Replace the placeholder boxes below with your actual thumbnail images. Each card shows the image, the formula, and the "why it worked" breakdown so buyers can adapt it to their niche.</em></p>
+
+    <div class="thumbnail-grid">
+
+        <div class="thumb-card">
+            <div class="thumb-image">
+                <!-- Replace this div with: <img src="thumbs/thumb-01.jpg" alt="Thumbnail 1"> -->
+                [Thumbnail Image 01 — Replace with actual image]
+            </div>
+            <div class="thumb-info">
+                <h4>Formula 01: Face + 2-Word Verdict</h4>
+                <div class="formula">EXPRESSION + CONTRASTING COLORS + 2 WORDS MAX</div>
+                <p>Big reaction face, 2-3 word bold text verdict, high-contrast colors. Works because faces hijack attention and 2 words commit to a stance viewers either agree or disagree with — both drive clicks.</p>
+            </div>
+        </div>
+
+        <div class="thumb-card">
+            <div class="thumb-image">
+                [Thumbnail Image 02 — Replace with actual image]
+            </div>
+            <div class="thumb-info">
+                <h4>Formula 02: Arrow + Shock Element</h4>
+                <div class="formula">FACE + RED ARROW + TARGET OBJECT</div>
+                <p>Bright red arrow pointing at the key element (person, dollar amount, headline). Eye naturally follows arrows. Forces the viewer to look at the thing you WANT them to look at before they scroll.</p>
+            </div>
+        </div>
+
+        <div class="thumb-card">
+            <div class="thumb-image">
+                [Thumbnail Image 03 — Replace with actual image]
+            </div>
+            <div class="thumb-info">
+                <h4>Formula 03: Split Screen Comparison</h4>
+                <div class="formula">LEFT: BEFORE / RIGHT: AFTER (or TARGET VS. HERO)</div>
+                <p>Two-panel composition. Left shows the "before" or the "villain." Right shows the "after" or "hero." Works because it communicates the entire video premise at a glance — curiosity comes from HOW the transformation happened.</p>
+            </div>
+        </div>
+
+        <div class="thumb-card">
+            <div class="thumb-image">
+                [Thumbnail Image 04 — Replace with actual image]
+            </div>
+            <div class="thumb-info">
+                <h4>Formula 04: The Circled Face</h4>
+                <div class="formula">CIRCLED PERSON + CURIOSITY TEXT</div>
+                <p>A face (usually a public figure, celebrity, or controversial person) circled in red or yellow. Signals "something about this person you didn't know" — maximum curiosity trigger for commentary/reaction niches.</p>
+            </div>
+        </div>
+
+        <div class="thumb-card">
+            <div class="thumb-image">
+                [Thumbnail Image 05 — Replace with actual image]
+            </div>
+            <div class="thumb-info">
+                <h4>Formula 05: The Money Shot</h4>
+                <div class="formula">CASH/NUMBER + FACE + MINIMAL TEXT</div>
+                <p>Large dollar amount or metric number paired with a reaction face. Works when the video is about results, income, or numbers specifically. The number itself is the hook — the face sells the emotion.</p>
+            </div>
+        </div>
+
+        <div class="thumb-card">
+            <div class="thumb-image">
+                [Thumbnail Image 06 — Replace with actual image]
+            </div>
+            <div class="thumb-info">
+                <h4>Formula 06: The Object Hero</h4>
+                <div class="formula">ISOLATED OBJECT + DRAMATIC LIGHTING + NO FACE</div>
+                <p>When the video is about a specific thing (product, document, headline, piece of tech), isolate it against a simple background with strong lighting. Works in niches where faces feel forced — tech, finance, analysis.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="pro-tip">
+        <span class="emoji">🎯</span>
+        <p><strong>How to use this swipe file:</strong> Don't copy the exact images. Copy the <em>formula</em>. Pick the formula that matches your video's emotional angle, then feed the formula into the Claude prompt from Section 3. Claude will write a 1of10 prompt that produces a thumbnail using that formula, customized for your topic and niche.</p>
+    </div>
+
+    <div class="testimonial">
+        <div class="quote-mark">"</div>
+        <div class="quote">The swipe file is worth the whole workbook on its own. I was using the same boring thumbnail style for months. Swapped to Formula 02 and my CTR went from 4% to 9% on the next upload. Felt like cheating.</div>
+        <div class="attribution">
+            <div class="avatar">A</div>
+            <div><strong>Aaron</strong> <span class="result">Full-time in 3.5 months</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== NEXT ==================== -->
+<section class="section" style="text-align: center;">
+    <h2>Toolkit locked in. Time to map your escape.</h2>
+    <p class="subtitle">Board 3 ties everything back to the real goal — replacing your 9-to-5. Live AdSense calculator, 90-day plan, and your pre-workshop readiness checklist.</p>
+    <p style="margin-top: 28px;">
+        <a href="board-3.html" style="display: inline-block; background: var(--accent); color: #0a0e1a; padding: 16px 36px; border-radius: 12px; text-decoration: none; font-weight: 800; font-size: 1.1rem;">🚀 Open Board 3: Build Your Escape →</a>
+    </p>
+    <p style="margin-top: 20px;"><a href="index.html" style="color: var(--text-muted); font-size: 0.9rem;">← Back to Hub</a></p>
+</section>
+
+<footer class="footer">
+    <p class="brand">AI Creator Workbook</p>
+    <p>Board 02 of 03 — Execute the System</p>
+</footer>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
