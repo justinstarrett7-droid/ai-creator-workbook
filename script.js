@@ -2,6 +2,30 @@
 // AI Creator Workbook — Shared JavaScript
 // ============================================
 
+// Smart hub navigation — remembers which version of the hub the user entered from
+(function() {
+    // If this page is the bumper hub, flag it
+    const path = window.location.pathname;
+    if (path.endsWith('index-bump.html') || path.endsWith('index-bump')) {
+        sessionStorage.setItem('hub_version', 'bump');
+    } else if (path.endsWith('index.html') || path.endsWith('/') || path === '') {
+        sessionStorage.setItem('hub_version', 'base');
+    }
+
+    // Rewrite all "back to hub" links based on which hub they came from
+    document.addEventListener('DOMContentLoaded', () => {
+        const hubVersion = sessionStorage.getItem('hub_version') || 'base';
+        const targetHub = hubVersion === 'bump' ? 'index-bump.html' : 'index.html';
+
+        // Find all links pointing to index.html and rewrite them if user came from bump hub
+        if (hubVersion === 'bump') {
+            document.querySelectorAll('a[href="index.html"]').forEach(link => {
+                link.setAttribute('href', targetHub);
+            });
+        }
+    });
+})();
+
 // Toggle prompt boxes
 document.addEventListener('click', (e) => {
     const header = e.target.closest('.prompt-header');
